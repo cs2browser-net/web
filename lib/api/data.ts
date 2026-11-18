@@ -102,7 +102,7 @@ export const apiEndpoints: APIEndpoint[] = [
             {
                 name: "gamemode",
                 in: "query",
-                description: "Filter by specific gamemode slug. Available slugs: zombie-escape, surf, bunnyhop, kz, deathmatch, retake, public, awp, aim, jailbreak, zombiemod, pistol-retake, arena, prophunt, scoutzknivez, ttt, minigames, 1v1, gungame, 5v5, combat-surf, hns, only-knife, deathrun, football, warcraft, maniac, duels, fight-yard, execute",
+                description: "Filter by specific gamemode slug. Available slugs: zombie-escape, surf, bunnyhop, kz, deathmatch, retake, public, awp, aim, jailbreak, zombiemod, pistol-retake, arena, prophunt, scoutzknivez, ttt, minigames, 1v1, gungame, 5v5, combat-surf, hns, only-knife, deathrun, football, warcraft, maniac, duels, fight-yard, execute, melon-racer",
                 required: false,
                 type: "string",
                 example: "surf"

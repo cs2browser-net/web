@@ -41,6 +41,7 @@ export const GamemodeSlugs: Record<string, GamemodeSpec> = {
     duels: { name: "Duels", searchBy: ["Map", "Hostname"], text: ["duels_", "1v1"] },
     "fight-yard": { name: "Fight Yard", searchBy: ["Map", "Hostname"], text: ["fy_", "fys_", "Fight Yard"] },
     execute: { name: "Execute", searchBy: ["Map", "Hostname"], text: ["am_", "execute"] },
+    "melon-racer": { name: "Melon Racer", searchBy: ["Map", "Hostname"], text: ["melon_racer", "Melon Racer"] },
 };
 
 export const mainCategories = [
@@ -60,6 +61,7 @@ export const allCategories = [
     ['Zombie Escape', 'Surf', 'BunnyHop', 'KZ', 'DeathMatch', 'Retake', 'Public', 'AWP', 'Jailbreak', 'Danger Zone'],
     ['Pistol Retake', 'Maniac', 'Arena', 'PropHunt', 'ScoutzKnivez', 'TTT', '1v1', 'GunGame', '5v5', 'Combat Surf'],
     ['HNS', 'Only Knife', 'DeathRun', 'MiniGames', 'AIM', 'Duels', 'Fight Yard', 'Execute', 'Warcraft', 'ZombieMod'],
+    ['Melon Racer'],
 ];
 
 export const escapeRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
