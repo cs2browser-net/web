@@ -32,7 +32,8 @@ export default function SearchBox({ onToggleFilters, servers }: SearchBoxProps) 
         }
 
         debounceTimeoutRef.current = setTimeout(() => {
-            filters.setFilters({ ...filters.filters, serverName: value });
+            const { filters: current, setFilters } = useFiltersStore.getState();
+            setFilters({ ...current, serverName: value });
         }, 300);
     }, []);
 
@@ -65,6 +66,7 @@ export default function SearchBox({ onToggleFilters, servers }: SearchBoxProps) 
             <div className="relative flex-1 w-full">
                 <InputGroup className="h-12 bg-gray-800/60 border-gray-700/50 text-white placeholder-gray-400 focus-visible:border-[#00feed] focus-visible:ring-[#00feed]/20">
                     <InputGroupInput
+                        defaultValue={filters.filters.serverName}
                         placeholder="Search server name, tag or IP..."
                         onFocus={() => setIsFocused(true)}
                         onBlur={() => setIsFocused(false)}
