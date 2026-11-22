@@ -28,7 +28,7 @@ export default function Legend() {
                     <div>
                         <div className="text-white font-medium text-sm">Total Players</div>
                         <div className="text-gray-400 text-xs">
-                            Total number of players across all active {SITE_VARIANT.toUpperCase()} servers
+                            Total number of players across found active {SITE_VARIANT.toUpperCase()} community servers
                         </div>
                     </div>
                 </div>

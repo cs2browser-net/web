@@ -103,7 +103,7 @@ export default function Charts({ serversChartData, playersChartData }: ChartsInt
                             <div className="w-4 h-4 bg-[#22c55e] rounded-full"></div>
                             <h3 className="text-base md:text-lg font-medium text-white">Total Player Count</h3>
                         </div>
-                        <p className="text-gray-400 text-xs md:text-sm">Total number of players across all {SITE_VARIANT.toUpperCase()} servers</p>
+                        <p className="text-gray-400 text-xs md:text-sm">Total number of players across found active {SITE_VARIANT.toUpperCase()} community servers</p>
                     </div>
 
                     {playersChartData.length > 0 ? (
