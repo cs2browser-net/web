@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "provider": "golang",
+  "packages": {
+    "node": "22"
+  },
+  "exclude": ["web/node_modules", "server/dist/web"],
+  "steps": {
+    "build": {
+      "commands": [
+        "npx --yes pnpm@9.1.1 --dir web install --frozen-lockfile",
+        "npx --yes pnpm@9.1.1 --dir web run build",
+        "..."
+      ]
+    }
+  },
+  "deploy": {
+    "inputs": [{ "step": "build", "include": ["out"] }]
+  }
+}
