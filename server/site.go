@@ -9,7 +9,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/swiftly-headquarters/minato/server"
+	"github.com/swiftlylabs/minato/server"
 )
 
 func op(id, summary string) func(*server.Operation) {

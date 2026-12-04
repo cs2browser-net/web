@@ -10,7 +10,7 @@ import (
 	"uuid"
 
 	"github.com/jackc/pgx/v5"
-	"github.com/swiftly-headquarters/minato/server"
+	"github.com/swiftlylabs/minato/server"
 )
 
 func registerAdmin(api *server.API, app *App) {

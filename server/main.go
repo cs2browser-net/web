@@ -15,9 +15,9 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/joho/godotenv"
 	"github.com/redis/go-redis/v9"
-	"github.com/swiftly-headquarters/minato/middleware"
-	"github.com/swiftly-headquarters/minato/server"
-	"github.com/swiftly-headquarters/minato/web"
+	"github.com/swiftlylabs/minato/middleware"
+	"github.com/swiftlylabs/minato/server"
+	"github.com/swiftlylabs/minato/web"
 )
 
 //go:embed all:dist

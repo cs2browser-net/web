@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/swiftly-headquarters/minato/server"
+	"github.com/swiftlylabs/minato/server"
 )
 
 func tag(tags ...string) func(*server.Operation) {

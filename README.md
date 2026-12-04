@@ -2,7 +2,7 @@
 
 | Folder   | What |
 | -------- | ---- |
-| `server` | Go server on [minato](https://github.com/swiftly-headquarters/minato), set up from the [Kura](https://github.com/swiftly-headquarters/kura) `web` template. One binary serves REST, gRPC and gRPC-web on one port, plus the built web app with each page's title and description filled in. |
+| `server` | Go server on [minato](https://github.com/swiftlylabs/minato), set up from the [Kura](https://github.com/swiftlylabs/kura) `web` template. One binary serves REST, gRPC and gRPC-web on one port, plus the built web app with each page's title and description filled in. |
 | `web`    | React app built with Vite and React Router. It calls the server through the gRPC-web client in `web/src/lib/sdk`, which is generated from `server/api.proto`. |
 
 ## Public REST API
